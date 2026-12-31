@@ -1,0 +1,5 @@
+Follow all architectural invariants, coding conventions, and build instructions defined in AGENTS.md.
+
+- Single-file Go stdlib-only CLI filter (`prune-backups.go`) (output binary name is `prups`).
+- Never delete files in Go; print pruned paths to stdout and trace logs to stderr.
+- Maintain `var Version` for `-ldflags` injection in `Dockerfile`.
